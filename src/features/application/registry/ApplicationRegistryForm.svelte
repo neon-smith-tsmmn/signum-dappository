@@ -53,7 +53,7 @@
         margin: 0 auto
     }
 
-    .creation__form--input {
+    .form--input {
         display: flex;
         flex-direction: column;
         align-items: center;
@@ -67,7 +67,7 @@
         margin-top: 2rem;
     }
 
-    .creation__form--input-field {
+    .form--input-field {
         display: block;
         width: 100%;
     }
@@ -79,11 +79,6 @@
 </style>
 
 <div class="creation__form">
-    <div class="creation__form--header">
-        <h4 class="mdc-typography--headline4">
-            Register New Application Token
-        </h4>
-    </div>
     <div class="creation__form--input">
         <div class="creation__form--input-field">
             <TextField bind:value={name}
@@ -148,14 +143,5 @@
     </div>
 
     <!-- TODO: License Field -->
-
-    <div class="creation__form--footer">
-        <Button on:click={handleCancel}>
-            <Label>Cancel</Label>
-        </Button>
-        <Button on:click={handleRegister} disabled={isInvalid}>
-            <Label>Register</Label>
-        </Button>
-    </div>
 </div>
 
