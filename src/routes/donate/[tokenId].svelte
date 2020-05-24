@@ -6,9 +6,8 @@
 </script>
 
 <script>
-    import Donation from '../../features/donation/Donation.svelte'
+    import Donation from '../../features/operations/Donation.svelte'
     import { tokens$ } from '../../features/application/applicationTokenStore'
-    import { beforeUpdate } from 'svelte'
     export let tokenId
 
     $: token = $tokens$.items.find( i => i.at === tokenId)
