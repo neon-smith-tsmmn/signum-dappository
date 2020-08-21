@@ -1,5 +1,4 @@
 import { calculateMinimumCreationFee } from '@burstjs/contracts'
-import { BurstValue } from '@burstjs/util'
 
 const TokenContract = {
     Version: 1,
